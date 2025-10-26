@@ -24,7 +24,7 @@ REGEX='^[[]([0-9]{2}[A-Za-z]{3}[0-9]{4} [0-9]{2}:[0-9]{2}:[0-9]{2}[.][0-9]+)[]] 
 
 DELIM=$'\x1F'  # unit separator
 
-echo "mc-chat-relay: following $LOG_FILE and relaying matched chat lines to Discord..."
+echo "mc-chat-to-discord: following $LOG_FILE and relaying matched chat lines to Discord..."
 
 # Start from new lines only; follow across rotations.
 tail -n0 -F -- "$LOG_FILE" \

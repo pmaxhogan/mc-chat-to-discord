@@ -1,4 +1,4 @@
-# mc-chat-relay
+# mc-chat-to-discord
 
 Watch a Minecraft server log file for chat lines and relay them to Discord via webhook, preserving the Minecraft username as the Discord webhook username.
 
