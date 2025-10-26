@@ -1,0 +1,13 @@
+version: "3.9"
+
+services:
+  mc-chat-to-discord:
+    image: ghcr.io/pmaxhogan/mc-chat-to-discord:latest
+    container_name: mc-chat-to-discord
+    environment:
+      LOG_FILE: /logs/latest.log # where the log is mounted inside the container
+      DISCORD_WEBHOOK_URL: ${DISCORD_WEBHOOK_URL}
+    volumes:
+      # Map your host log file into the container at /logs/latest.log (read-only).
+      - ${HOST_LOG_FILE}:/logs/latest.log:ro
+    restart: unless-stopped
